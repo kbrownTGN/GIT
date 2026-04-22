@@ -1,3 +1,5 @@
 New course project
 
-Un proyecto para cambiar...algo
+Un proyecto que cambiará...algo
+
+Pero qué...?
